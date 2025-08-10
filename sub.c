@@ -1,3 +1,4 @@
      MY NAME IS Yamuna
-     am studying in amity university Banglore
+     am studying in amity university BEngalURU
+     am percuing B.tech CSE
 
