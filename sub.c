@@ -1,1 +1,3 @@
-     my nAme is yamuna
+     MY NAME IS Yamuna
+     am studying in amity university Banglore
+
